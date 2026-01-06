@@ -1,0 +1,11 @@
+# Compiled class files
+bin/
+*.class
+
+# Data files (exclude local data from repo)
+data/
+
+# IDE files (optional but good practice)
+.vscode/
+.idea/
+*.iml
